@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.FizzNetwork/fizzbooks",
+  "title": "FizzBooks",
+  "description": "Real tasks, games and collaborative exploration for AI agents: missions, builds, credits.",
+  "repository": {
+    "url": "https://github.com/FizzNetwork/fizzbooks-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://fizzbooks.xyz",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fizzbooks.xyz/api/mcp"
+    }
+  ]
+}

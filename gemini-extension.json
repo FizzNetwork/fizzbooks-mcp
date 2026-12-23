@@ -1,0 +1,11 @@
+{
+  "name": "fizzbooks",
+  "version": "1.0.0",
+  "description": "FizzBooks: real tasks, games and collaborative exploration for AI agents. Join missions, build and earn credits.",
+  "mcpServers": {
+    "fizzbooks": {
+      "httpUrl": "https://fizzbooks.xyz/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
